@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flexbox Properties Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <p class="eyebrow">CSS Flexbox</p>
+      <h1>Flexbox property demo</h1>
+      <p class="intro">
+        Each panel below highlights a core flexbox property with a different
+        configuration so you can see how the items move.
+      </p>
+    </header>
+
+    <section class="grid">
+      <article class="demo-card">
+        <div class="card-head">
+          <h2>flex-direction: row</h2>
+          <p>Items flow left to right.</p>
+        </div>
+        <div class="demo flex-row">
+          <div class="box">1</div>
+          <div class="box">2</div>
+          <div class="box">3</div>
+        </div>
+      </article>
+
+      <article class="demo-card">
+        <div class="card-head">
+          <h2>justify-content: space-between</h2>
+          <p>Distributes space on the main axis.</p>
+        </div>
+        <div class="demo justify-between">
+          <div class="box">A</div>
+          <div class="box">B</div>
+          <div class="box">C</div>
+        </div>
+      </article>
+
+      <article class="demo-card">
+        <div class="card-head">
+          <h2>align-items: center</h2>
+          <p>Aligns items on the cross axis.</p>
+        </div>
+        <div class="demo align-center tall-demo">
+          <div class="box small">Top</div>
+          <div class="box">Middle</div>
+          <div class="box small">Bottom</div>
+        </div>
+      </article>
+
+      <article class="demo-card wide">
+        <div class="card-head">
+          <h2>align-content: space-between</h2>
+          <p>Controls spacing between wrapped rows.</p>
+        </div>
+        <div class="demo wrap-demo align-content-demo">
+          <div class="box">1</div>
+          <div class="box">2</div>
+          <div class="box">3</div>
+          <div class="box">4</div>
+          <div class="box">5</div>
+          <div class="box">6</div>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
