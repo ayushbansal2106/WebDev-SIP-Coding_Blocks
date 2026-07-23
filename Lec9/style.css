@@ -1,0 +1,152 @@
+/* Lec 9 - Desktop to Responsive Layout */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+/* header */
+header {
+    background: #c0392b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header p {
+    margin-top: 5px;
+}
+
+/* navigation */
+nav {
+    background: #2c3e50;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #e74c3c;
+}
+
+/* two column layout for desktop */
+.page-layout {
+    display: flex;
+    max-width: 1100px;
+    margin: 20px auto;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+/* main content takes more space */
+.main-content {
+    flex: 3;
+}
+
+/* sidebar takes less space */
+.sidebar {
+    flex: 1;
+}
+
+/* article styling */
+article {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+article h2 {
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+article img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+article p {
+    color: #555;
+    line-height: 1.6;
+}
+
+/* sidebar boxes */
+.sidebar-box {
+    background: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.sidebar-box h3 {
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+.sidebar-box ul {
+    padding-left: 20px;
+}
+
+.sidebar-box li {
+    margin-bottom: 5px;
+    color: #555;
+}
+
+/* footer */
+footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* --- TABLET VIEW (768px and below) --- */
+@media (max-width: 768px) {
+
+    /* stack columns vertically */
+    .page-layout {
+        flex-direction: column;
+    }
+
+    /* nav links stack */
+    nav a {
+        display: block;
+        margin: 8px 0;
+    }
+}
+
+/* --- PHONE VIEW (480px and below) --- */
+@media (max-width: 480px) {
+
+    header {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    article {
+        padding: 12px;
+    }
+
+    .page-layout {
+        padding: 0 10px;
+    }
+}
