@@ -1,0 +1,41 @@
+<!-- Lec 22 - Fetch API data and display it on the webpage -->
+
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>API Data Viewer</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #f4f4f4; padding: 20px; }
+    h1 { text-align: center; margin-bottom: 10px; color: #333; }
+    .btn-row { text-align: center; margin: 20px 0; }
+    button { padding: 10px 20px; margin: 5px; background: #2563eb; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 14px; }
+    button:hover { background: #1d4ed8; }
+    #loading { text-align: center; color: #888; font-size: 16px; margin: 20px; }
+    .cards { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+    .card { width: 300px; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+    .card h3 { margin-bottom: 8px; color: #2563eb; }
+    .card p { color: #555; font-size: 14px; line-height: 1.5; }
+    .card .email { color: #888; font-size: 12px; margin-top: 8px; }
+  </style>
+</head>
+
+<body>
+
+  <h1>API Data Viewer</h1>
+
+  <div class="btn-row">
+    <button id="fetch-users-btn">Fetch Users</button>
+    <button id="fetch-posts-btn">Fetch Posts</button>
+  </div>
+
+  <p id="loading"></p>
+
+  <div class="cards" id="data-container"></div>
+
+  <script src="app.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,126 @@
+<!-- Lec 19 - Create DOM-based interactions using buttons and inputs -->
+
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>DOM Interactions</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 600px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+
+    .section {
+      background: #f9f9f9;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 8px;
+      border: 1px solid #ddd;
+    }
+
+    input[type="text"] {
+      padding: 8px;
+      width: 60%;
+      margin-right: 10px;
+    }
+
+    button {
+      padding: 8px 16px;
+      background: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #1d4ed8;
+    }
+
+    #output {
+      margin-top: 10px;
+      padding: 10px;
+      background: #e8f4e8;
+      border-radius: 5px;
+    }
+
+    #item-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    #item-list li {
+      padding: 8px;
+      margin: 5px 0;
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+    }
+
+    .color-box {
+      width: 150px;
+      height: 150px;
+      background: #3498db;
+      margin: 10px 0;
+      border-radius: 10px;
+      transition: background 0.3s;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>DOM Interactions</h1>
+
+  <!-- Section 1: Change Text -->
+  <div class="section">
+    <h2>1. Change Text</h2>
+    <p id="my-text">Click the button to change this text!</p>
+    <button id="change-btn">Change Text</button>
+  </div>
+
+  <!-- Section 2: Greeting -->
+  <div class="section">
+    <h2>2. Greet User</h2>
+    <input type="text" id="name-input" placeholder="Enter your name">
+    <button id="greet-btn">Greet Me</button>
+    <div id="output"></div>
+  </div>
+
+  <!-- Section 3: Add Items to List -->
+  <div class="section">
+    <h2>3. Dynamic List</h2>
+    <input type="text" id="item-input" placeholder="Enter an item">
+    <button id="add-btn">Add Item</button>
+    <ul id="item-list"></ul>
+  </div>
+
+  <!-- Section 4: Change Color -->
+  <div class="section">
+    <h2>4. Change Color on Click</h2>
+    <div class="color-box" id="color-box"></div>
+    <button id="color-btn">Change Color</button>
+  </div>
+
+  <!-- Section 5: Counter -->
+  <div class="section">
+    <h2>5. Counter</h2>
+    <h3 id="counter-display">0</h3>
+    <button id="plus-btn">+</button>
+    <button id="minus-btn">-</button>
+    <button id="reset-btn">Reset</button>
+  </div>
+
+  <script src="app.js"></script>
+
+</body>
+
+</html>

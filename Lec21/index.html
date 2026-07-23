@@ -1,0 +1,72 @@
+<!-- Lec 21 - Rebuild a DOM feature using jQuery -->
+
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>jQuery Demo</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 600px; margin: 30px auto; padding: 20px; }
+    h1 { text-align: center; color: #333; }
+    .section { background: #f9f9f9; padding: 20px; margin: 20px 0; border-radius: 8px; border: 1px solid #ddd; }
+    button { padding: 8px 16px; background: #0077b6; color: white; border: none; border-radius: 5px; cursor: pointer; margin: 5px; }
+    button:hover { background: #005f8d; }
+    input[type="text"] { padding: 8px; width: 60%; margin-right: 10px; }
+    .hidden-box { display: none; padding: 15px; background: #d4edda; margin-top: 10px; border-radius: 5px; }
+    .highlight { background: #fff3cd !important; font-weight: bold; }
+    #jquery-list { list-style: none; padding: 0; }
+    #jquery-list li { padding: 8px; margin: 5px 0; background: white; border: 1px solid #ddd; border-radius: 4px; }
+  </style>
+</head>
+
+<body>
+
+  <h1>jQuery Examples</h1>
+
+  <!-- 1: Change Text -->
+  <div class="section">
+    <h2>1. Change Text with jQuery</h2>
+    <p id="demo-text">Click the button to change me!</p>
+    <button id="change-text-btn">Change Text</button>
+  </div>
+
+  <!-- 2: Show/Hide -->
+  <div class="section">
+    <h2>2. Toggle Box</h2>
+    <button id="toggle-btn">Toggle Box</button>
+    <div class="hidden-box" id="toggle-box">
+      This box can be shown and hidden using jQuery!
+    </div>
+  </div>
+
+  <!-- 3: Fade Effect -->
+  <div class="section">
+    <h2>3. Fade Effect</h2>
+    <button id="fade-btn">Fade Toggle</button>
+    <div id="fade-box" style="padding:15px; background:#cce5ff; margin-top:10px; border-radius:5px;">
+      I fade in and out!
+    </div>
+  </div>
+
+  <!-- 4: Add CSS Class -->
+  <div class="section">
+    <h2>4. Toggle Highlight</h2>
+    <p id="highlight-text">Click the button to highlight me!</p>
+    <button id="highlight-btn">Toggle Highlight</button>
+  </div>
+
+  <!-- 5: Dynamic List -->
+  <div class="section">
+    <h2>5. Add Items with jQuery</h2>
+    <input type="text" id="jquery-input" placeholder="Enter item">
+    <button id="jquery-add-btn">Add</button>
+    <ul id="jquery-list"></ul>
+  </div>
+
+  <!-- jQuery CDN -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="app.js"></script>
+
+</body>
+
+</html>
