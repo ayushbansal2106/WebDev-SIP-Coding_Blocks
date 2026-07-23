@@ -1,0 +1,168 @@
+/* Lec 10 - CSS Animations */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* ===== ANIMATED HERO SECTION ===== */
+
+/* gradient background that shifts colors */
+.hero {
+    background: linear-gradient(45deg, #6a11cb, #2575fc, #6a11cb);
+    background-size: 300% 300%;
+    animation: gradientMove 6s ease infinite;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+/* keyframe for moving gradient */
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* hero text fades in when page loads */
+.hero-text {
+    animation: fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* animated hero button */
+.hero-btn {
+    padding: 12px 30px;
+    font-size: 16px;
+    background: white;
+    color: #6a11cb;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.hero-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* ===== ANIMATED CARDS ===== */
+
+.services {
+    padding: 50px 20px;
+    text-align: center;
+    background: #f9f9f9;
+}
+
+.services h2 {
+    margin-bottom: 40px;
+    color: #333;
+}
+
+.cards-row {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* cards slide up when page loads */
+.card {
+    width: 280px;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+    animation: slideUp 0.8s ease;
+}
+
+/* each card has a slight delay */
+.card-2 {
+    animation-delay: 0.2s;
+}
+
+.card-3 {
+    animation-delay: 0.4s;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #6a11cb;
+}
+
+.card p {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+/* animated card button */
+.card-btn {
+    padding: 8px 20px;
+    background: #6a11cb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.card-btn:hover {
+    background: #2575fc;
+    transform: scale(1.05);
+}
+
+/* footer */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

@@ -1,0 +1,73 @@
+/* Lec 12 - Custom CSS to override and improve Bootstrap */
+
+/* using Google Font */
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* custom navbar color */
+.navbar {
+    background-color: #1a1a2e !important;
+}
+
+/* custom hero section */
+.hero-section {
+    background: linear-gradient(135deg, #16213e, #0f3460);
+    padding: 80px 20px;
+}
+
+/* custom button style */
+.btn-custom {
+    background-color: #e94560;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 10px 25px;
+}
+
+.btn-custom:hover {
+    background-color: #c73651;
+    color: white;
+}
+
+/* improved card styling */
+.custom-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+    padding: 15px;
+}
+
+.custom-card:hover {
+    transform: translateY(-8px);
+}
+
+.custom-card .card-title {
+    color: #1a1a2e;
+    font-weight: 700;
+}
+
+/* price text */
+.price {
+    font-size: 22px;
+    color: #e94560;
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+/* stats section */
+.stats-section {
+    background-color: #1a1a2e;
+}
+
+.stats-section h2 {
+    font-weight: 700;
+    font-size: 36px;
+}
+
+/* footer */
+footer {
+    background-color: #0f3460;
+    color: white;
+}
